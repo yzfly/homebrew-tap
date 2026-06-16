@@ -2,28 +2,28 @@
 class Seek < Formula
   desc "DeepSeek API 命令行薄壳, 兼容 DashScope 等 OpenAI 兼容服务"
   homepage "https://github.com/yzfly/seek-cli"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.0/seek_0.1.0_darwin_arm64.tar.gz"
-      sha256 "9de5b8dbfce92eeea0f3fcb388ed95115adad0971492084e57efe49a476273d0"
+      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.1/seek_0.1.1_darwin_arm64.tar.gz"
+      sha256 "dc3e000690fed73eaaa0008d0f3788c9dacbd845392d10a78e3dd2c4aed1cf0f"
     end
     on_intel do
-      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.0/seek_0.1.0_darwin_amd64.tar.gz"
-      sha256 "c1b8c4e6194abe79e9f5d40f2e528cb1223f19e378f480739889e7931619a33b"
+      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.1/seek_0.1.1_darwin_amd64.tar.gz"
+      sha256 "80462952b22be33fa44bdacbfcf842f991708330749ab2239749ff82c12d9a5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.0/seek_0.1.0_linux_arm64.tar.gz"
-      sha256 "b974ac648ab562cc1999b3f573f85e7278d49ecaf4c55060a5f80f96aab0fb17"
+      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.1/seek_0.1.1_linux_arm64.tar.gz"
+      sha256 "acfe53e1fddf276633848d177c91c934f32d3b00fc6517b698363c5027cf2879"
     end
     on_intel do
-      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.0/seek_0.1.0_linux_amd64.tar.gz"
-      sha256 "6b963bb73e2f3c6e31aba3d1b321ce6d968bc282947fdfb4e341a55ba71a2d70"
+      url "https://github.com/yzfly/seek-cli/releases/download/v0.1.1/seek_0.1.1_linux_amd64.tar.gz"
+      sha256 "f3390245711f8e9656466550df2a2bb6a702e680a7b4784eef76ff27f1af732a"
     end
   end
 
