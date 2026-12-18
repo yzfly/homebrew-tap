@@ -1,0 +1,33 @@
+name: LightRead cask
+
+# 改动 Casks/lightread.rb 时在 macOS 上检查并实际安装一遍
+on:
+  push:
+    paths: ['Casks/lightread.rb', '.github/workflows/lightread.yml']
+  pull_request:
+    paths: ['Casks/lightread.rb', '.github/workflows/lightread.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-latest
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: style / audit / install / uninstall
+        run: |
+          tap="$(brew --repository)/Library/Taps/yzfly/homebrew-tap"
+          rm -rf "$tap" && mkdir -p "$(dirname "$tap")" && cp -R "$GITHUB_WORKSPACE" "$tap"
+          brew trust --cask yzfly/tap/lightread
+          brew style --cask yzfly/tap/lightread
+          brew audit --cask --strict --online yzfly/tap/lightread
+          brew install yzfly/tap/lightread
+          version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' /Applications/LightRead.app/Contents/Info.plist)
+          grep -q "version \"$version\"" Casks/lightread.rb
+          brew uninstall --zap yzfly/tap/lightread
+          test ! -e /Applications/LightRead.app
