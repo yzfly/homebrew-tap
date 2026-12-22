@@ -18,4 +18,4 @@ brew install yzfly/tap/seek
 brew install yzfly/tap/lightread
 ```
 
-升级用 `brew upgrade lightread`，卸载并清除数据用 `brew uninstall --zap lightread`。Cask 由轻阅仓库发版后自动更新，源文件在 [packaging/homebrew](https://github.com/yzfly/LightRead/tree/main/packaging/homebrew)。
+升级用 `brew upgrade lightread`，卸载并清除数据用 `brew uninstall --zap lightread`。Cask 的源文件在 [packaging/homebrew](https://github.com/yzfly/LightRead/tree/main/packaging/homebrew)。
