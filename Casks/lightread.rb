@@ -1,9 +1,9 @@
 cask "lightread" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.16.2"
-  sha256 arm:   "ba61f8a2e10be3fb5451a8d89f7007e34749c7705be9c580fbcf0e610e48c62d",
-         intel: "4d892916a4107ce1a0dcbc6d50cbaea937d984df61a35f1624ea321365d79080"
+  version "2.16.3"
+  sha256 arm:   "873e13b9852f52532b97062ca2f3636e04a9246b11a5672a161c1586a4cbbfaf",
+         intel: "24e1a5ef731378e90527c37b77456754de2aeefcd2610743941e65127d93c466"
 
   url "https://github.com/yzfly/LightRead/releases/download/v#{version}/LightRead_#{version}_#{arch}.dmg",
       verified: "github.com/yzfly/LightRead/"
